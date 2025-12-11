@@ -1,0 +1,10 @@
+{
+  "languageMode": "nonstrict",
+  "aliases": {
+    "Packages": "Packages/",
+    "Server": "src/Server/",
+    "Client": "src/Client/",
+    "Shared": "src/Shared/",
+    "App": "src/Client/App/"
+  }
+}

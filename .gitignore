@@ -1,0 +1,4 @@
+sourcemap.json
+Packages/
+**/*.rbxlx
+dist/
